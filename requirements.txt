@@ -1,0 +1,22 @@
+# CHSB Test Platform - Next.js Project
+# Node.js versiyasi: 18+ yoki 20+
+
+## Frontend Dependencies (package.json'da avtomatik o'rnatiladi)
+# - Next.js 16
+# - React 19
+# - TypeScript
+# - Tailwind CSS v4
+# - shadcn/ui components
+# - Lucide React (iconlar)
+
+## Backend Integration
+# - Supabase (PostgreSQL database + Auth)
+# - @supabase/ssr
+# - @supabase/supabase-js
+
+## O'rnatish va Ishga Tushirish
+
+### 1. Loyihani Yuklab Olish
+```bash
+# ZIP faylni yuklab oling va ochib oling yoki
+# GitHub'dan clone qiling (agar mavjud bo'lsa)
